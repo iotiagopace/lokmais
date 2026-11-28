@@ -94,7 +94,7 @@ phone.addEventListener('input',()=>{phone.setCustomValidity('');phone.removeAttr
 // Captação real no CRM Atriva (snippet carregado no fim da página).
 // O snippet captura qualquer "submit" da página; aqui ele é interceptado antes (window, fase de captura)
 // para que só um pedido validado e completo seja enviado, e nunca o clique em "Continuar".
-const WA_UNIT='5531972285918';
+const WA_UNIT='5531953493195';
 let leadSent=false;
 const formatPhone=d=>d.length===11?`(${d.slice(0,2)}) ${d.slice(2,7)}-${d.slice(7)}`:`(${d.slice(0,2)}) ${d.slice(2,6)}-${d.slice(6)}`;
 function waLink(name,plan){const msg=`Olá! Sou ${name||'interessado'} e quero alugar uma moto na LokMais Contagem.${plan?` Plano: ${label(plan)} (${money(plan.weeklyCents)} por semana).`:''}`;return `https://wa.me/${WA_UNIT}?text=${encodeURIComponent(msg)}`;}
